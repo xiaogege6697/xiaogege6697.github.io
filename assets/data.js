@@ -1,5 +1,5 @@
 window.__PORTFOLIO_V2__ = {
-  "generatedAt": "2026-11-29T04:15:53.430Z",
+  "generatedAt": "2026-11-30T04:49:22.708Z",
   "categories": [
     {
       "id": "core",
@@ -39,6 +39,34 @@ window.__PORTFOLIO_V2__ = {
   ],
   "repos": [
     {
+      "name": "metalslime-perspective-skill",
+      "description": "知识蒸馏·投资认知：基于药神(metalslime)2019-2026全周期公开内容（2万帖+91万字碎碎念深读）的投资思维分身 Skill | Investment thinking lens distilled from 5 years of a Chinese cross-market investor's public posts — cycles, IRR discipline, supply-chain penetration, propagation-chain pricing",
+      "url": "https://github.com/xiaogege6697/metalslime-perspective-skill",
+      "language": null,
+      "stars": 4,
+      "topics": [
+        "agent-skill",
+        "ai-agent",
+        "china",
+        "claude-code",
+        "codex",
+        "cognitive-framework",
+        "investment",
+        "investment-research",
+        "knowledge-distillation",
+        "mental-models",
+        "openclaw",
+        "persona-skill",
+        "perspective-skill",
+        "skill",
+        "stock-market",
+        "value-investing",
+        "xueqiu"
+      ],
+      "updatedAt": "2026-11-30T03:28:52Z",
+      "category": "distill"
+    },
+    {
       "name": "tcm-db",
       "description": "倪海厦中医知识数据库 - 3,867条记录，涵盖中药/方剂/医案/经典/针灸/天纪 | Ni Haixia TCM knowledge base: 3,867 structured SQLite records + 2,987 OCR lecture transcripts, RAG-ready",
       "url": "https://github.com/xiaogege6697/tcm-db",
@@ -71,34 +99,6 @@ window.__PORTFOLIO_V2__ = {
       ],
       "updatedAt": "2026-11-12T05:38:45Z",
       "category": "infra"
-    },
-    {
-      "name": "metalslime-perspective-skill",
-      "description": "知识蒸馏·投资认知：基于药神(metalslime)2019-2026全周期公开内容（2万帖+91万字碎碎念深读）的投资思维分身 Skill | Investment thinking lens distilled from 5 years of a Chinese cross-market investor's public posts — cycles, IRR discipline, supply-chain penetration, propagation-chain pricing",
-      "url": "https://github.com/xiaogege6697/metalslime-perspective-skill",
-      "language": null,
-      "stars": 3,
-      "topics": [
-        "agent-skill",
-        "ai-agent",
-        "china",
-        "claude-code",
-        "codex",
-        "cognitive-framework",
-        "investment",
-        "investment-research",
-        "knowledge-distillation",
-        "mental-models",
-        "openclaw",
-        "persona-skill",
-        "perspective-skill",
-        "skill",
-        "stock-market",
-        "value-investing",
-        "xueqiu"
-      ],
-      "updatedAt": "2026-11-06T03:05:32Z",
-      "category": "distill"
     },
     {
       "name": "investor-pitch",
