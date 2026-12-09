@@ -1,5 +1,5 @@
 window.__PORTFOLIO_V2__ = {
-  "generatedAt": "2026-12-08T08:50:56.112Z",
+  "generatedAt": "2026-12-09T08:15:50.271Z",
   "categories": [
     {
       "id": "core",
@@ -43,7 +43,7 @@ window.__PORTFOLIO_V2__ = {
       "description": "倪海厦中医知识数据库 - 3,867条记录，涵盖中药/方剂/医案/经典/针灸/天纪 | Ni Haixia TCM knowledge base: 3,867 structured SQLite records + 2,987 OCR lecture transcripts, RAG-ready",
       "url": "https://github.com/xiaogege6697/tcm-db",
       "language": "Python",
-      "stars": 24,
+      "stars": 25,
       "topics": [
         "api",
         "chinese-medicine",
@@ -54,7 +54,7 @@ window.__PORTFOLIO_V2__ = {
         "tcm",
         "traditional-chinese-medicine"
       ],
-      "updatedAt": "2026-12-03T08:56:45Z",
+      "updatedAt": "2026-12-09T02:25:02Z",
       "category": "knowledge"
     },
     {
