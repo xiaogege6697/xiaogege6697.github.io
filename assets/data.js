@@ -1,5 +1,5 @@
 window.__PORTFOLIO_V2__ = {
-  "generatedAt": "2026-12-09T08:15:50.271Z",
+  "generatedAt": "2026-12-10T11:49:22.857Z",
   "categories": [
     {
       "id": "core",
