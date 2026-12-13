@@ -1,5 +1,5 @@
 window.__PORTFOLIO_V2__ = {
-  "generatedAt": "2026-12-12T12:43:19.990Z",
+  "generatedAt": "2026-12-13T10:32:38.499Z",
   "categories": [
     {
       "id": "core",
@@ -39,30 +39,11 @@ window.__PORTFOLIO_V2__ = {
   ],
   "repos": [
     {
-      "name": "tcm-db",
-      "description": "倪海厦中医知识数据库 - 3,867条记录，涵盖中药/方剂/医案/经典/针灸/天纪 | Ni Haixia TCM knowledge base: 3,867 structured SQLite records + 2,987 OCR lecture transcripts, RAG-ready",
-      "url": "https://github.com/xiaogege6697/tcm-db",
-      "language": "Python",
-      "stars": 25,
-      "topics": [
-        "api",
-        "chinese-medicine",
-        "knowledge-base",
-        "local-first",
-        "nihaixia",
-        "sqlite",
-        "tcm",
-        "traditional-chinese-medicine"
-      ],
-      "updatedAt": "2026-12-09T02:25:02Z",
-      "category": "knowledge"
-    },
-    {
       "name": "metalslime-perspective-skill",
       "description": "知识蒸馏·投资认知：基于药神(metalslime)2019-2026全周期公开内容（2万帖+91万字碎碎念深读）的投资思维分身 Skill | Investment thinking lens distilled from 5 years of a Chinese cross-market investor's public posts — cycles, IRR discipline, supply-chain penetration, propagation-chain pricing",
       "url": "https://github.com/xiaogege6697/metalslime-perspective-skill",
       "language": null,
-      "stars": 4,
+      "stars": 5,
       "topics": [
         "agent-skill",
         "ai-agent",
@@ -82,8 +63,27 @@ window.__PORTFOLIO_V2__ = {
         "value-investing",
         "xueqiu"
       ],
-      "updatedAt": "2026-11-30T03:28:52Z",
+      "updatedAt": "2026-12-13T02:47:41Z",
       "category": "distill"
+    },
+    {
+      "name": "tcm-db",
+      "description": "倪海厦中医知识数据库 - 3,867条记录，涵盖中药/方剂/医案/经典/针灸/天纪 | Ni Haixia TCM knowledge base: 3,867 structured SQLite records + 2,987 OCR lecture transcripts, RAG-ready",
+      "url": "https://github.com/xiaogege6697/tcm-db",
+      "language": "Python",
+      "stars": 25,
+      "topics": [
+        "api",
+        "chinese-medicine",
+        "knowledge-base",
+        "local-first",
+        "nihaixia",
+        "sqlite",
+        "tcm",
+        "traditional-chinese-medicine"
+      ],
+      "updatedAt": "2026-12-09T02:25:02Z",
+      "category": "knowledge"
     },
     {
       "name": "xiaogege6697.github.io",
