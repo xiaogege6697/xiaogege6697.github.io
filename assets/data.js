@@ -1,5 +1,5 @@
 window.__PORTFOLIO_V2__ = {
-  "generatedAt": "2026-12-19T02:53:36.497Z",
+  "generatedAt": "2026-12-20T02:38:09.765Z",
   "categories": [
     {
       "id": "core",
@@ -43,7 +43,7 @@ window.__PORTFOLIO_V2__ = {
       "description": "倪海厦中医知识数据库 - 3,867条记录，涵盖中药/方剂/医案/经典/针灸/天纪 | Ni Haixia TCM knowledge base: 3,867 structured SQLite records + 2,987 OCR lecture transcripts, RAG-ready",
       "url": "https://github.com/xiaogege6697/tcm-db",
       "language": "Python",
-      "stars": 26,
+      "stars": 27,
       "topics": [
         "api",
         "chinese-medicine",
@@ -54,8 +54,54 @@ window.__PORTFOLIO_V2__ = {
         "tcm",
         "traditional-chinese-medicine"
       ],
-      "updatedAt": "2026-12-18T05:19:20Z",
+      "updatedAt": "2026-12-19T17:48:26Z",
       "category": "knowledge"
+    },
+    {
+      "name": "nihaixia-perspective-skill",
+      "description": "倪海厦中医思维分身 Skill：三层架构（易理→医理转译→临床启发式）+ 原文页码级溯源，事实层对接 tcm-db 数据库 | Ni Haixia TCM-thinking persona skill: 3-layer Yi→medicine→clinical heuristics with page-level source anchors, for Claude/Codex/Cursor",
+      "url": "https://github.com/xiaogege6697/nihaixia-perspective-skill",
+      "language": null,
+      "stars": 3,
+      "topics": [
+        "ai-skill",
+        "chinese",
+        "claude-code",
+        "knowledge-distillation",
+        "nihaixia",
+        "persona-skill",
+        "tcm",
+        "traditional-chinese-medicine"
+      ],
+      "updatedAt": "2026-12-19T17:47:42Z",
+      "category": "distill"
+    },
+    {
+      "name": "wangdalei-perspective-skill",
+      "description": "价投作者王大磊（雪球ID：雾满龙冈）人物分身：周期+逆向+安全边际+人生哲学，语料2019-2026全周期 v2.0.0合并版 | Wang Dalei (Xueqiu ID: Wumanlonggang) persona: cycles, contrarian value & life philosophy, 2019-2026 complete corpus, merged v2.0.0",
+      "url": "https://github.com/xiaogege6697/wangdalei-perspective-skill",
+      "language": null,
+      "stars": 1,
+      "topics": [
+        "agent-skill",
+        "ai-agent",
+        "china",
+        "claude-code",
+        "cognitive-framework",
+        "investment",
+        "investment-research",
+        "knowledge-distillation",
+        "mental-models",
+        "openclaw",
+        "persona-skill",
+        "perspective-skill",
+        "skill",
+        "stock-market",
+        "value-investing",
+        "xueqiu"
+      ],
+      "updatedAt": "2026-12-19T17:46:55Z",
+      "category": "distill"
     },
     {
       "name": "metalslime-perspective-skill",
@@ -111,25 +157,6 @@ window.__PORTFOLIO_V2__ = {
       "category": "infra"
     },
     {
-      "name": "nihaixia-perspective-skill",
-      "description": "倪海厦中医思维分身 Skill：三层架构（易理→医理转译→临床启发式）+ 原文页码级溯源，事实层对接 tcm-db 数据库 | Ni Haixia TCM-thinking persona skill: 3-layer Yi→medicine→clinical heuristics with page-level source anchors, for Claude/Codex/Cursor",
-      "url": "https://github.com/xiaogege6697/nihaixia-perspective-skill",
-      "language": null,
-      "stars": 2,
-      "topics": [
-        "ai-skill",
-        "chinese",
-        "claude-code",
-        "knowledge-distillation",
-        "nihaixia",
-        "persona-skill",
-        "tcm",
-        "traditional-chinese-medicine"
-      ],
-      "updatedAt": "2026-11-02T02:03:33Z",
-      "category": "distill"
-    },
-    {
       "name": "sharepad-zh",
       "description": "SharePad 非官方 GPLv3 中文改进版：通过 USB 将 iPad 画面显示在 Mac 独立窗口，附完整源码与安装包。",
       "url": "https://github.com/xiaogege6697/sharepad-zh",
@@ -158,33 +185,6 @@ window.__PORTFOLIO_V2__ = {
       "topics": [],
       "updatedAt": "2026-09-23T07:43:48Z",
       "category": "infra"
-    },
-    {
-      "name": "wangdalei-perspective-skill",
-      "description": "价投作者王大磊（雪球ID：雾满龙冈）人物分身：周期+逆向+安全边际+人生哲学，语料2019-2026全周期 v2.0.0合并版 | Wang Dalei (Xueqiu ID: Wumanlonggang) persona: cycles, contrarian value & life philosophy, 2019-2026 complete corpus, merged v2.0.0",
-      "url": "https://github.com/xiaogege6697/wangdalei-perspective-skill",
-      "language": null,
-      "stars": 0,
-      "topics": [
-        "agent-skill",
-        "ai-agent",
-        "china",
-        "claude-code",
-        "cognitive-framework",
-        "investment",
-        "investment-research",
-        "knowledge-distillation",
-        "mental-models",
-        "openclaw",
-        "persona-skill",
-        "perspective-skill",
-        "skill",
-        "stock-market",
-        "value-investing",
-        "xueqiu"
-      ],
-      "updatedAt": "2026-09-20T04:51:32Z",
-      "category": "distill"
     },
     {
       "name": "butler-skill",
